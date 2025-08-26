@@ -1,0 +1,16 @@
+{
+  "input": {
+    "Name": "minecraft:fire",
+    "Properties": {
+      "age": "11",
+      "east": "false",
+      "north": "false",
+      "south": "false",
+      "up": "false",
+      "west": "false"
+    }
+  },
+  "output": {
+    "Name": "minecraft:soul_fire"
+  }
+}

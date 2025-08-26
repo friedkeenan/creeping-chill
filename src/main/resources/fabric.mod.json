@@ -1,0 +1,43 @@
+{
+    "schemaVersion": 1,
+    "id": "creeping-chill",
+    "version": "${version}",
+
+    "name": "Creeping Chill",
+    "description": "The land wants not for ghosts, only for warmth.",
+
+    "authors": [
+        "friedkeenan"
+    ],
+
+    "contact": {
+        "homepage": "https://github.com/friedkeenan/creeping-chill",
+        "sources": "https://github.com/friedkeenan/creeping-chill",
+        "issues": "https://github.com/friedkeenan/creeping-chill/issues"
+    },
+
+    "license": "ISC",
+    "icon": "assets/creeping-chill/icon.png",
+
+    "environment": "*",
+    "entrypoints": {
+        "fabric-datagen": [
+            "io.github.friedkeenan.creeping_chill.data.CreepingChillDataGenerator"
+        ],
+
+        "main": [
+            "io.github.friedkeenan.creeping_chill.CreepingChill"
+        ]
+    },
+
+    "mixins": [
+        "creeping-chill.mixins.json"
+    ],
+
+    "depends": {
+        "fabricloader": ">=0.17.2",
+        "minecraft": "~1.21.8",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}

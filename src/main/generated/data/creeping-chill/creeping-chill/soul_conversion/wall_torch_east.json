@@ -1,0 +1,14 @@
+{
+  "input": {
+    "Name": "minecraft:wall_torch",
+    "Properties": {
+      "facing": "east"
+    }
+  },
+  "output": {
+    "Name": "minecraft:soul_wall_torch",
+    "Properties": {
+      "facing": "east"
+    }
+  }
+}

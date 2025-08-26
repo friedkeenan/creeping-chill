@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "input": {
+    "Name": "minecraft:cyan_candle",
+    "Properties": {
+      "candles": "3",
+      "lit": "true",
+      "waterlogged": "false"
+    }
+  },
+  "output": {
+    "Name": "soulcandles:cyan_soul_candle",
+    "Properties": {
+      "candles": "3",
+      "lit": "true",
+      "waterlogged": "false"
+    }
+  }
+}

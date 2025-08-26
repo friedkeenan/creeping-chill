@@ -1,0 +1,19 @@
+{
+    "required": true,
+    "package": "io.github.friedkeenan.creeping_chill.mixin",
+    "compatibilityLevel": "JAVA_21",
+
+    "mixins": [
+        "BlockBehaviorAccessor",
+        "SoulFireCanSurviveMoreBlocks",
+        "ShouldDoSoulConversionInWorldGen",
+        "DoSoulConversionInWorldGen",
+        "DoSoulConversionInStructurePiece",
+        "DoSoulConversionInStructureTemplate",
+        "DoSoulConversion"
+    ],
+
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

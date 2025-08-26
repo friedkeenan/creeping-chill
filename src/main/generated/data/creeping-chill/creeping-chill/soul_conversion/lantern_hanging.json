@@ -1,0 +1,16 @@
+{
+  "input": {
+    "Name": "minecraft:lantern",
+    "Properties": {
+      "hanging": "true",
+      "waterlogged": "false"
+    }
+  },
+  "output": {
+    "Name": "minecraft:soul_lantern",
+    "Properties": {
+      "hanging": "true",
+      "waterlogged": "false"
+    }
+  }
+}

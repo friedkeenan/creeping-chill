@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "input": {
+    "Name": "minecraft:pink_candle_cake",
+    "Properties": {
+      "lit": "true"
+    }
+  },
+  "output": {
+    "Name": "soulcandles:pink_soul_candle_cake",
+    "Properties": {
+      "lit": "true"
+    }
+  }
+}

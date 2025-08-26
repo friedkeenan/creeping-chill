@@ -1,0 +1,20 @@
+{
+  "input": {
+    "Name": "minecraft:campfire",
+    "Properties": {
+      "facing": "east",
+      "lit": "true",
+      "signal_fire": "false",
+      "waterlogged": "false"
+    }
+  },
+  "output": {
+    "Name": "minecraft:soul_campfire",
+    "Properties": {
+      "facing": "east",
+      "lit": "true",
+      "signal_fire": "false",
+      "waterlogged": "false"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "input": {
+    "Name": "minecraft:purple_candle",
+    "Properties": {
+      "candles": "3",
+      "lit": "true",
+      "waterlogged": "true"
+    }
+  },
+  "output": {
+    "Name": "soulcandles:purple_soul_candle",
+    "Properties": {
+      "candles": "3",
+      "lit": "true",
+      "waterlogged": "true"
+    }
+  }
+}

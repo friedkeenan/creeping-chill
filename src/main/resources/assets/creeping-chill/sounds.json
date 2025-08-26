@@ -1,0 +1,43 @@
+{
+    "block.creeping_chill.convert_to_soul": {
+        "sounds": [
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed4",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed5",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed6",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed7",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed8",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed9",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            },
+            {
+                "name": "minecraft:enchant/soulspeed/soulspeed10",
+                "attenuation_distance": 12,
+                "volume": 0.25
+            }
+        ],
+
+        "subtitle": "subtitles.block.creeping_chill.convert_to_soul"
+    }
+}

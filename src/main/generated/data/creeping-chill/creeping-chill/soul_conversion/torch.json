@@ -1,0 +1,8 @@
+{
+  "input": {
+    "Name": "minecraft:torch"
+  },
+  "output": {
+    "Name": "minecraft:soul_torch"
+  }
+}
